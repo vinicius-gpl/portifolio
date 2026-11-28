@@ -1,4 +1,5 @@
 import type { RequestHandler } from './$types';
+import { SOCIAL_IMAGE_URL } from '$lib/data/cdn';
 
 export const GET: RequestHandler = async () => {
 	const siteUrl = 'https://vinicius-gpl.com';
@@ -16,7 +17,7 @@ export const GET: RequestHandler = async () => {
 		<xhtml:link rel="alternate" hreflang="pt-br" href="${siteUrl}/" />
 		<xhtml:link rel="alternate" hreflang="en" href="${siteUrl}/en" />
 		<image:image>
-			<image:loc>${siteUrl}/social/vinicius-gpl.com.png</image:loc>
+			<image:loc>${SOCIAL_IMAGE_URL}</image:loc>
 			<image:title>Vinícius GPL - Portfólio</image:title>
 			<image:caption>Desenvolvedor Full-Stack</image:caption>
 		</image:image>
@@ -29,7 +30,7 @@ export const GET: RequestHandler = async () => {
 		<xhtml:link rel="alternate" hreflang="pt-br" href="${siteUrl}/" />
 		<xhtml:link rel="alternate" hreflang="en" href="${siteUrl}/en" />
 		<image:image>
-			<image:loc>${siteUrl}/social/vinicius-gpl.com.png</image:loc>
+			<image:loc>${SOCIAL_IMAGE_URL}</image:loc>
 			<image:title>Vinícius GPL - Portfolio</image:title>
 			<image:caption>Full-Stack Developer</image:caption>
 		</image:image>

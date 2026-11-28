@@ -1,0 +1,11 @@
+// Public R2 bucket `portifolio-cdn`, served at cdn.vinicius-gpl.com.
+export const CDN_URL = 'https://cdn.vinicius-gpl.com';
+
+// Bump when brand files are replaced in place, so cached copies are refetched.
+const BRAND_VERSION = '2';
+
+export const cdn = (path: string) => `${CDN_URL}/${path}`;
+
+export const brandAsset = (path: string) => `${cdn(`brand/${path}`)}?v=${BRAND_VERSION}`;
+
+export const SOCIAL_IMAGE_URL = cdn('social/vinicius-gpl.com.png');

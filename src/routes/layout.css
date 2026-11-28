@@ -3,48 +3,58 @@
 
 @layer base {
 	:root {
-		/* Near-black neutral background scale — matches the site's dark UI,
-		   NOT Catppuccin's own base/mantle (no purple/blue cast). */
-		--ink-crust: #050506;
-		--ink-mantle: #0a0a0c;
-		--ink-base: #0f0f11;
-		--ink-surface0: #1a1a1d;
-		--ink-surface1: #2a2a2e;
-		--ink-surface2: #3a3a3f;
+		/* Brand palette (vinicius::gpl) */
+		--preto: #141110;
+		--marfim: #f3ebdd;
+		--framboesa: #d61f5c;
+		--cappuccino: #b08d6e;
+		--espresso: #5c4433;
+		--grafite: #2a2528;
+		--marfim-claro: #fbf7f0;
 
-		/* Near-white neutral text scale — deliberately gray, no tint. */
-		--fg-text: #f5f5f5;
-		--fg-subtext1: #d4d4d6;
-		--fg-subtext0: #a8a8ac;
-		--fg-overlay2: #8a8a8e;
-		--fg-overlay1: #6e6e72;
-		--fg-overlay0: #545458;
+		/* Warm dark background scale, built from preto → grafite */
+		--ink-crust: #0c0a09;
+		--ink-mantle: #100d0c;
+		--ink-base: var(--preto);
+		--ink-surface0: #201b1c;
+		--ink-surface1: var(--grafite);
+		--ink-surface2: #3a3236;
 
-		/* Catppuccin Mocha accents — used as-is, only for accent/status colors */
-		--ctp-mauve: #cba6f7;
-		--ctp-lavender: #b4befe;
-		--ctp-blue: #89b4fa;
-		--ctp-sapphire: #74c7ec;
-		--ctp-sky: #89dceb;
-		--ctp-teal: #94e2d5;
-		--ctp-green: #a6e3a1;
-		--ctp-yellow: #f9e2af;
-		--ctp-peach: #fab387;
-		--ctp-maroon: #eba0ac;
-		--ctp-red: #f38ba8;
-		--ctp-pink: #f5c2e7;
+		/* Warm text scale, built from marfim → cappuccino */
+		--fg-text: var(--marfim);
+		--fg-subtext1: #ddd2c2;
+		--fg-subtext0: #b9ab98;
+		--fg-overlay2: #9a8a78;
+		--fg-overlay1: #7d6d5f;
+		--fg-overlay0: #5f5349;
+
+		/* Accent/status colors, tuned to sit next to framboesa */
+		--ctp-mauve: var(--framboesa);
+		--ctp-lavender: #e8598a;
+		--ctp-blue: #8fb3c9;
+		--ctp-sapphire: #7aa8bf;
+		--ctp-sky: #8fc2cf;
+		--ctp-teal: #8cc4b0;
+		--ctp-green: #9cc48a;
+		--ctp-yellow: #e6c27a;
+		--ctp-peach: var(--cappuccino);
+		--ctp-maroon: #e07b93;
+		--ctp-red: #ef5a6f;
+		--ctp-pink: #f08cae;
 
 		/* Semantic tokens */
 		--color-bg: var(--ink-base);
 		--color-bg-elevated: var(--ink-mantle);
-		--color-bg-header: rgba(10, 10, 12, 0.85);
+		--color-bg-header: rgba(20, 17, 16, 0.85);
 		--color-border: var(--ink-surface0);
 		--color-border-hover: var(--ink-surface1);
 		--color-text: var(--fg-text);
 		--color-text-muted: var(--fg-subtext0);
 		--color-text-faint: var(--fg-overlay1);
-		--color-accent: var(--ctp-mauve);
-		--color-accent-soft: rgba(203, 166, 247, 0.14);
+		--color-accent: var(--framboesa);
+		--color-accent-soft: rgba(214, 31, 92, 0.16);
+		--color-accent-2: var(--cappuccino);
+		--color-on-accent: var(--marfim-claro);
 		--color-status-done: var(--ctp-green);
 		--color-status-pre-release: var(--ctp-yellow);
 		--color-status-in-progress: var(--ctp-blue);
@@ -82,7 +92,7 @@
 	}
 
 	::selection {
-		background: rgba(203, 166, 247, 0.35);
+		background: rgba(214, 31, 92, 0.4);
 		color: var(--color-text);
 	}
 }
@@ -106,6 +116,14 @@
 	}
 }
 
+/* Apple-style continuous corners, same superellipse (n ≈ 3.1) as the VG and
+   mascot icons. Mask instead of border-radius so the curve is exact. */
+.squircle {
+	-webkit-mask: url('https://cdn.vinicius-gpl.com/brand/shapes/squircle.svg') center / 100% 100%
+		no-repeat;
+	mask: url('https://cdn.vinicius-gpl.com/brand/shapes/squircle.svg') center / 100% 100% no-repeat;
+}
+
 /* GSAP 3D Tilt & Spotlight Cards */
 .card-3d {
 	transform-style: preserve-3d;
@@ -126,7 +144,7 @@
 	border-radius: inherit;
 	background: radial-gradient(
 		500px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-		rgba(203, 166, 247, 0.12),
+		rgba(214, 31, 92, 0.1),
 		transparent 45%
 	);
 	opacity: 0;

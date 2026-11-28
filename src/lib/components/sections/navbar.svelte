@@ -5,11 +5,14 @@
 	import { IsMobile } from '$lib/hooks/is-mobile.svelte';
 	import { navigation } from '$lib/store/navigation.svelte';
 	import type { Section } from '$lib/store/navigation.svelte';
+	import BrandWordmark from '$lib/components/primitives/brand-wordmark.svelte';
 	import * as m from '$lib/paraglide/messages';
 
 	const isMobile = new IsMobile();
 
 	let scrolled = $state(false);
+	// Bumped on hover to replay the wordmark's typing animation.
+	let replay = $state(0);
 
 	$effect(() => {
 		const onScroll = () => {
@@ -41,8 +44,9 @@
 <header class="navbar" class:scrolled aria-label={m['nav.navigation']()}>
 	<nav class="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
 		<div class="flex flex-1 items-center justify-start">
-			<a href="#hero" onclick={() => select('hero')} class="brand">
-				{m['site.name']()}
+			<a href="#hero" onclick={() => select('hero')} onmouseenter={() => replay++} class="brand">
+				<BrandWordmark {replay} />
+				<span class="sr-only">{m['site.name']()}</span>
 			</a>
 		</div>
 
@@ -121,17 +125,10 @@
 	}
 
 	.brand {
-		font-size: 0.7rem;
-		font-weight: 700;
-		letter-spacing: 0.25em;
-		text-transform: uppercase;
-		color: var(--color-text-muted);
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
 		text-decoration: none;
-		font-family: var(--font-mono);
-		transition: color 0.2s;
-	}
-	.brand:hover {
-		color: var(--color-accent);
 	}
 
 	.nav-links {
@@ -187,7 +184,7 @@
 		color: var(--color-text);
 	}
 	.lang-btn.active {
-		color: var(--color-bg);
+		color: var(--color-on-accent);
 		background: var(--color-accent);
 	}
 

@@ -5,10 +5,22 @@
 	import { RESUME_URL } from '$lib/data/resume';
 	import type { GitHubUser } from '$lib/service/github.service';
 	import * as m from '$lib/paraglide/messages';
+	import { brandAsset } from '$lib/data/cdn';
+	import { splash } from '$lib/store/splash.svelte';
 	import { gsap } from 'gsap';
 	import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
+	const COMPANY_URL = 'https://www.linkedin.com/company/vinicius-gpl/';
+
 	let { github }: { github: GitHubUser | null } = $props();
+
+	// GitHub serves the avatar at any size via `s`; ask for a sharp one.
+	const photoUrl = $derived.by(() => {
+		if (!github?.avatar_url) return null;
+		const url = new URL(github.avatar_url);
+		url.searchParams.set('s', '640');
+		return url.toString();
+	});
 
 	let heroEl: HTMLElement;
 	let contentEl: HTMLDivElement;
@@ -19,8 +31,9 @@
 
 		gsap.registerPlugin(ScrollTrigger);
 
-		// Intro entrance animation
-		const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+		// Intro entrance animation; built paused (starting states applied right away)
+		// and played once the mascot splash has left the screen.
+		const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
 
 		const avatar = contentEl.querySelector('.hero-avatar');
 		const eyebrow = contentEl.querySelector('.hero-eyebrow');
@@ -32,7 +45,7 @@
 		if (avatar) {
 			tl.fromTo(
 				avatar,
-				{ scale: 0.6, opacity: 0 },
+				{ scale: 0.8, opacity: 0 },
 				{ scale: 1, opacity: 1, duration: 0.6, ease: 'back.out(1.7)' }
 			);
 		}
@@ -62,6 +75,8 @@
 			);
 		}
 
+		splash.whenDone(() => tl.play());
+
 		// Scroll scale exit scrub: gently scales down and dims as user scrolls down towards projects
 		const scrollTween = gsap.to(contentEl, {
 			scale: 0.92,
@@ -90,36 +105,44 @@
 	class="hero flex min-h-[100dvh] flex-col items-center justify-center px-6 pt-24 pb-16 text-center"
 >
 	<div bind:this={contentEl} class="flex max-w-3xl flex-col items-center will-change-transform">
-		{#if github?.avatar_url}
+		{#if photoUrl && github}
 			<img
-				src={github.avatar_url}
+				src={photoUrl}
 				alt={github.login}
-				width="64"
-				height="64"
-				class="hero-avatar mb-6 h-16 w-16 rounded-full border border-[var(--color-border)]"
+				width="136"
+				height="136"
+				class="hero-avatar squircle"
 			/>
 		{/if}
 
-		<p class="hero-eyebrow">{m['hero.eyebrow']()}</p>
-		<h1 class="hero-name">Vinícius Gabriel</h1>
-		<p class="hero-role">{m['hero.role']()}</p>
-		<p class="hero-subtitle">{m['hero.subtitle']()}</p>
+		<div class="hero-copy">
+			<p class="hero-eyebrow">{m['hero.eyebrow']()}</p>
+			<h1 class="hero-name">Vinícius Gabriel</h1>
+			<p class="hero-role">{m['hero.role']()}</p>
+			<p class="hero-subtitle">{m['hero.subtitle']()}</p>
+			<p class="hero-meta">
+				<a href={COMPANY_URL} target="_blank" rel="noopener noreferrer" class="company">
+					<img src={brandAsset('vg/icon-192.png')} alt="" width="18" height="18" />
+					{m['hero.company_label']()} · <strong>VINICIUS GPL</strong>
+				</a>
+			</p>
 
-		<div class="hero-ctas">
-			<a href="#projects" class="btn-primary">{m['hero.cta_projects']()}</a>
-			<a
-				href="https://github.com/vinicius-gpl"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="btn-ghost"
-			>
-				<GithubIcon size={16} />
-				<span>GitHub</span>
-			</a>
-			<a href={RESUME_URL} target="_blank" rel="noopener noreferrer" class="btn-ghost">
-				<Download size={16} />
-				<span>{m['resume.download']()}</span>
-			</a>
+			<div class="hero-ctas">
+				<a href="#projects" class="btn-primary">{m['hero.cta_projects']()}</a>
+				<a
+					href="https://github.com/vinicius-gpl"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="btn-ghost"
+				>
+					<GithubIcon size={16} />
+					<span>GitHub</span>
+				</a>
+				<a href={RESUME_URL} target="_blank" rel="noopener noreferrer" class="btn-ghost">
+					<Download size={16} />
+					<span>{m['resume.download']()}</span>
+				</a>
+			</div>
 		</div>
 	</div>
 
@@ -133,15 +156,61 @@
 		position: relative;
 	}
 
+	.hero-copy {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.hero-avatar {
+		width: 136px;
+		height: 136px;
+		margin-bottom: 2rem;
+		object-fit: cover;
+		background: var(--color-bg-elevated);
+	}
+
 	.hero-eyebrow {
 		font-family: var(--font-mono);
 		font-size: 0.85rem;
 		color: var(--color-accent);
-		margin-bottom: 1rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.hero-meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem 0.9rem;
+		font-size: 0.85rem;
+		color: var(--color-text-faint);
+		margin-bottom: 1.75rem;
+	}
+	.company {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		color: inherit;
+		text-decoration: none;
+		transition: color 0.15s;
+	}
+	.company strong {
+		font-weight: 600;
+		color: var(--color-text-muted);
+		transition: color 0.15s;
+	}
+	.company:hover strong {
+		color: var(--color-accent);
+	}
+	.company img {
+		width: 18px;
+		height: 18px;
+		border-radius: 5px;
 	}
 
 	.hero-name {
-		font-size: clamp(2.25rem, 7vw, 4rem);
+		font-size: clamp(2.25rem, 6vw, 3.5rem);
 		font-weight: 800;
 		letter-spacing: -0.03em;
 		color: var(--color-text);
@@ -150,18 +219,18 @@
 	}
 
 	.hero-role {
-		font-size: clamp(1.25rem, 4vw, 1.75rem);
+		font-size: clamp(1.15rem, 3.5vw, 1.5rem);
 		font-weight: 700;
 		color: var(--color-text-muted);
-		margin-bottom: 1.5rem;
+		margin-bottom: 1rem;
 	}
 
 	.hero-subtitle {
-		max-width: 42ch;
+		max-width: 52ch;
 		font-size: 1rem;
 		line-height: 1.7;
 		color: var(--color-text-muted);
-		margin-bottom: 2.25rem;
+		margin-bottom: 0.75rem;
 	}
 
 	.hero-ctas {
@@ -169,7 +238,7 @@
 		flex-wrap: wrap;
 		align-items: center;
 		justify-content: center;
-		gap: 1rem;
+		gap: 0.75rem;
 	}
 
 	.btn-primary {
@@ -178,7 +247,7 @@
 		padding: 0.7rem 1.5rem;
 		border-radius: 8px;
 		background: var(--color-accent);
-		color: var(--color-bg);
+		color: var(--color-on-accent);
 		font-size: 0.85rem;
 		font-weight: 700;
 		text-decoration: none;

@@ -20,7 +20,7 @@
 	use:scrollScale={{ mode: 'scrub', startScale: 0.9, exitScale: 0.96 }}
 >
 	<div
-		class="overflow-hidden rounded-[10px] border border-[var(--color-border)] bg-[var(--color-bg-elevated)] transition-shadow duration-300 hover:shadow-xl hover:shadow-[rgba(203,166,247,0.06)]"
+		class="overflow-hidden rounded-[10px] border border-[var(--color-border)] bg-[var(--color-bg-elevated)] transition-shadow duration-300 hover:shadow-xl hover:shadow-[rgba(214,31,92,0.08)]"
 		use:card3D={{ maxRotation: 5, hoverScale: 1.015 }}
 	>
 		<ProjectImage
