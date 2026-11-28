@@ -353,7 +353,7 @@
 		padding: 0.75rem 1.6rem;
 		border-radius: 10px;
 		background: var(--color-accent);
-		color: var(--color-bg);
+		color: var(--color-on-accent);
 		font-size: 0.88rem;
 		font-weight: 700;
 		font-family: inherit;

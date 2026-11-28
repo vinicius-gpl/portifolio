@@ -11,9 +11,10 @@
 	import Navbar from '$lib/components/sections/navbar.svelte';
 	import Toast from '$lib/components/composites/toast.svelte';
 	import ScrollProgress from '$lib/components/ui/scroll-progress.svelte';
+	import MascotSplash from '$lib/components/ui/mascot-splash.svelte';
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.svg';
 	import * as m from '$lib/paraglide/messages';
+	import { SOCIAL_IMAGE_URL } from '$lib/data/cdn';
 
 	let { children } = $props();
 	const locale = $derived(browser ? (getLocaleForUrl(page.url.href) ?? getLocale()) : getLocale());
@@ -33,7 +34,7 @@
 				jobTitle: locale === 'pt-br' ? 'Desenvolvedor Full-Stack' : 'Full-Stack Developer',
 				description: m['site.description'](),
 				url: 'https://vinicius-gpl.com',
-				image: 'https://vinicius-gpl.com/social/vinicius-gpl.com.png',
+				image: SOCIAL_IMAGE_URL,
 				sameAs: ['https://github.com/vinicius-gpl'],
 				knowsAbout: [
 					'TypeScript',
@@ -69,7 +70,7 @@
 				'@id': page.url.href,
 				url: page.url.href,
 				name: m['site.title'](),
-				primaryImageOfPage: 'https://vinicius-gpl.com/social/vinicius-gpl.com.png',
+				primaryImageOfPage: SOCIAL_IMAGE_URL,
 				isPartOf: {
 					'@id': 'https://vinicius-gpl.com/#website'
 				},
@@ -99,14 +100,16 @@
 
 <svelte:head>
 	<title>{m['site.title']()}</title>
-	<link rel="icon" href={favicon} />
+	<link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+	<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2" />
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
 
 	<!-- Core SEO Meta Tags -->
 	<meta name="description" content={m['site.description']()} />
 	<meta name="keywords" content={m['site.keywords']()} />
 	<meta name="author" content="Vinícius GPL" />
 	<meta name="robots" content="index, follow" />
-	<meta name="theme-color" content="#1e1e2e" />
+	<meta name="theme-color" content="#141110" />
 
 	<!-- Canonical & Multilingual Alternate Links -->
 	<link rel="canonical" href={page.url.href} />
@@ -127,11 +130,8 @@
 	<meta property="og:type" content="profile" />
 	<meta property="og:url" content={page.url.href} />
 	<meta property="og:locale" content={locale === 'pt-br' ? 'pt_BR' : 'en_US'} />
-	<meta property="og:image" content="https://vinicius-gpl.com/social/vinicius-gpl.com.png" />
-	<meta
-		property="og:image:secure_url"
-		content="https://vinicius-gpl.com/social/vinicius-gpl.com.png"
-	/>
+	<meta property="og:image" content={SOCIAL_IMAGE_URL} />
+	<meta property="og:image:secure_url" content={SOCIAL_IMAGE_URL} />
 	<meta property="og:image:type" content="image/png" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
@@ -141,7 +141,7 @@
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content={m['site.og_title']()} />
 	<meta name="twitter:description" content={m['site.og_description']()} />
-	<meta name="twitter:image" content="https://vinicius-gpl.com/social/vinicius-gpl.com.png" />
+	<meta name="twitter:image" content={SOCIAL_IMAGE_URL} />
 	<meta name="twitter:image:alt" content={m['site.og_title']()} />
 
 	<!-- JSON-LD Structured Data for Google & AI Engines.
@@ -150,6 +150,9 @@
 	     above for why. -->
 	<script type="application/ld+json" use:bindJsonLd={jsonLd}></script>
 </svelte:head>
+
+<!-- Opening: the mascot pops in, takes a breath and the page comes in. -->
+<MascotSplash label={m['splash.label']()} />
 
 <ScrollProgress />
 

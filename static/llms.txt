@@ -15,7 +15,7 @@
 - [Official Portfolio (Portuguese)](https://vinicius-gpl.com/): Official portfolio homepage in Brazilian Portuguese.
 - [Official Portfolio (English)](https://vinicius-gpl.com/en): Official portfolio homepage in English.
 - [GitHub Profile](https://github.com/vinicius-gpl): Open-source repositories, contributions, and active projects.
-- [Curriculum Vitae / Resume (PDF)](https://curriculum.vinicius-gpl.com/Vinicius%20Gabriel%20Pereira%20Leitao.pdf): Official downloadable resume.
+- [Curriculum Vitae / Resume (PDF)](https://cdn.vinicius-gpl.com/curriculum/Vinicius%20Gabriel%20Pereira%20Leitao.pdf): Official downloadable resume.
 - [Sitemap](https://vinicius-gpl.com/sitemap.xml): XML sitemap for search engines and crawlers.
 
 ---
@@ -225,5 +225,5 @@
 - **GitHub**: https://github.com/vinicius-gpl
 - **Email**: contact@vinicius-gpl.com
 - **WhatsApp**: https://wa.me/5562992952214 (+55 62 99295-2214)
-- **Curriculum Vitae**: https://curriculum.vinicius-gpl.com/Vinicius%20Gabriel%20Pereira%20Leitao.pdf
+- **Curriculum Vitae**: https://cdn.vinicius-gpl.com/curriculum/Vinicius%20Gabriel%20Pereira%20Leitao.pdf
 - **Sitemap**: https://vinicius-gpl.com/sitemap.xml
