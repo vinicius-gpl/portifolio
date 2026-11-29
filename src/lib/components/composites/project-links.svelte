@@ -1,8 +1,7 @@
 <script lang="ts">
 	import { ExternalLink } from 'lucide-svelte';
 	import GithubIcon from '../primitives/github-icon.svelte';
-	import type { Project } from '$lib/data/projects';
-	import { ACEROLA_LOGO_URL } from '$lib/data/cdn';
+	import { ACEROLA_LOGO_URL, type Project } from '$lib/data/projects';
 	import * as m from '$lib/paraglide/messages';
 
 	let { project }: { project: Project } = $props();

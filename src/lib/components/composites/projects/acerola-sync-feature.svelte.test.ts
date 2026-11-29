@@ -40,7 +40,7 @@ describe('AcerolaSyncFeature', () => {
 		const { container } = render(AcerolaSyncFeature);
 
 		expect(container.querySelector('.desktop-img')?.getAttribute('src')).toBe(
-			'https://cdn.acerola.app/brand/apps/sync/preview-1920x1080.png'
+			'https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/hero.jpg'
 		);
 		expect(project.previewDimensions).toEqual({ width: 1920, height: 1080 });
 	});
