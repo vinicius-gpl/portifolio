@@ -42,11 +42,11 @@
 		left: 0;
 		right: 0;
 		height: 2.5px;
-		background: linear-gradient(90deg, var(--ctp-lavender), var(--ctp-mauve), var(--ctp-pink));
+		background: linear-gradient(90deg, var(--cappuccino), var(--framboesa));
 		transform-origin: 0% 50%;
 		transform: scaleX(0);
 		z-index: 100;
 		pointer-events: none;
-		box-shadow: 0 0 8px rgba(203, 166, 247, 0.6);
+		box-shadow: 0 0 8px rgba(214, 31, 92, 0.5);
 	}
 </style>

@@ -3,6 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vitest/config';
 import { playwright } from '@vitest/browser-playwright';
 import { sveltekit } from '@sveltejs/kit/vite';
+import svg from '@poppanator/sveltekit-svg';
 
 export default defineConfig({
 	server: {
@@ -19,6 +20,10 @@ export default defineConfig({
 	},
 	plugins: [
 		tailwindcss(),
+		// The mascot is drawn part by part (MascotSplash), so it is imported from its .svg file with
+		// ?component, never written in the code. No SVGO: the animation needs the file's groups and
+		// ids as they are.
+		svg({ includePaths: ['./static/brand/logo/'], svgoOptions: false }),
 		sveltekit(),
 		paraglideVitePlugin({
 			project: './project.inlang',

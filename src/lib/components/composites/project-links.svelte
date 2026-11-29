@@ -2,6 +2,7 @@
 	import { ExternalLink } from 'lucide-svelte';
 	import GithubIcon from '../primitives/github-icon.svelte';
 	import type { Project } from '$lib/data/projects';
+	import { ACEROLA_LOGO_URL } from '$lib/data/cdn';
 	import * as m from '$lib/paraglide/messages';
 
 	let { project }: { project: Project } = $props();
@@ -17,7 +18,7 @@
 		{/if}
 		{#if project.docs}
 			<a href={project.docs} target="_blank" rel="noopener noreferrer" class="link">
-				<img src="/icons/acerola-logo.svg" alt="" class="link-icon" />
+				<img src={ACEROLA_LOGO_URL} alt="" class="link-icon" />
 				{m['projects.docs']()}
 			</a>
 		{/if}

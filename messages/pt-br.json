@@ -15,11 +15,15 @@
 		"contact": "Contato",
 		"navigation": "Navegação"
 	},
+	"splash": {
+		"label": "Carregando"
+	},
 	"hero": {
 		"eyebrow": "Olá, meu nome é",
 		"role": "Desenvolvedor Full-Stack",
 		"subtitle": "Desenvolvimento de aplicações web, serviços backend e apps nativos.",
-		"cta_projects": "Ver projetos"
+		"cta_projects": "Ver projetos",
+		"company_label": "Fundador"
 	},
 	"projects": {
 		"title": "Projetos",

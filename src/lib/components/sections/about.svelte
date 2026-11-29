@@ -28,6 +28,27 @@
 
 	const TIMELINE = $derived([
 		{
+			company: 'VINICIUS GPL',
+			role:
+				getLocale() === 'pt-br'
+					? 'Desenvolvedor de Software (PJ)'
+					: 'Software Developer (Contractor)',
+			period: getLocale() === 'pt-br' ? 'out/2026 — Presente' : 'Oct/2026 — Present',
+			current: true,
+			highlights:
+				getLocale() === 'pt-br'
+					? [
+							'Desenvolvimento de software sob encomenda: aplicações web e APIs.',
+							'Consultoria em TI e suporte técnico.',
+							'Manutenção e hospedagem de aplicações.'
+						]
+					: [
+							'Custom software development: web applications and APIs.',
+							'IT consulting and technical support.',
+							'Application maintenance and hosting.'
+						]
+		},
+		{
 			company: 'Azuos Assessoria Contábil',
 			role: getLocale() === 'pt-br' ? 'Desenvolvedor' : 'Developer',
 			period: getLocale() === 'pt-br' ? 'set/2026 — Presente' : 'Sep/2026 — Present',
@@ -67,27 +88,6 @@
 							'Engineered and maintained internal mission-critical applications for the Personnel Acts Secretariat.',
 							'Built software with Java, React, and Node.js to automate administrative workflows and data pipelines.',
 							'Applied modern software practices and AI tooling for developer acceleration.'
-						]
-		},
-		{
-			company: 'Acerola Reader',
-			role:
-				getLocale() === 'pt-br'
-					? 'Criador & Desenvolvedor (Projeto Pessoal)'
-					: 'Creator & Maintainer (Personal Project)',
-			period: '2026',
-			current: false,
-			highlights:
-				getLocale() === 'pt-br'
-					? [
-							'Monorepo multiplataforma distribuído e assinado na Microsoft Store oficial.',
-							'Sincronização de progresso peer-to-peer (P2P) sem servidor central via Rust (iroh/QUIC).',
-							'Cliente Desktop em Rust + Tauri + Svelte 5 e cliente Android nativo em Kotlin + Jetpack Compose via FFI.'
-						]
-					: [
-							'Cross-platform monorepo officially distributed and signed on the Microsoft Store.',
-							'Local-first peer-to-peer (P2P) sync protocol built in Rust (iroh/QUIC) with zero central server dependency.',
-							'Desktop app built with Rust, Tauri and Svelte 5; native Android app with Kotlin, Compose and Rust FFI.'
 						]
 		}
 	]);
@@ -198,8 +198,9 @@
 			</div>
 		</div>
 
-		<!-- Right: Bento Cards -->
-		<div class="flex flex-col gap-6">
+		<!-- Right: Bento Cards — lg:mt-11 offsets the timeline title (h-5 + mb-6)
+		     so the first card lines up with the first timeline card. -->
+		<div class="flex flex-col gap-6 lg:mt-11">
 			<!-- Bento 1: Microsoft Store & Core Engineering -->
 			<div
 				class="rounded-xl border border-[var(--color-border)] bg-[var(--color-bg-elevated)] p-5 transition-colors hover:border-[var(--color-border-hover)]"
@@ -239,7 +240,7 @@
 				</div>
 
 				<a
-					href="https://github.com/vinicius-gpl/acerola-reader"
+					href="https://github.com/acerola-labs/acerola-reader"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-1.5 text-[0.75rem] font-semibold text-[var(--color-accent)] hover:underline"
