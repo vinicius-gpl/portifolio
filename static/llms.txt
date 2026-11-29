@@ -29,6 +29,7 @@
   - Configuration, hardening, deployment, and ongoing maintenance of Linux VPS infrastructure hosting the company's core software services and internal applications.
   - Development, maintenance, and monitoring of backend microservices using Node.js and NestJS, including relational database modeling and automated schema migrations.
   - Integration of modern AI developer workflows (such as Claude Code) into the engineering routine for automated code reviews, refactoring, and dev velocity.
+  - Implementation of Ticket Os, the company's IT service desk platform (support tickets, hardware inventory, maintenance and a systems Kanban).
 
 ### 2. Tribunal de Contas dos Municípios do Estado de Goiás (TCM-GO)
 - **Role**: Software Engineering Intern (Secretaria de Atos de Pessoal)
@@ -140,7 +141,24 @@
   - [Screenshot - Settings Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/config-screen.png)
   - [Screenshot - Network Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/network-screen.png)
 
-### 3. Brand Maker
+### 3. Acerola Sync
+- **Status**: Shipped / Done
+- **Category**: Anime & Manga Tracking Browser Extension with Self-Hosted AniList Sync
+- **Description**: Personal AniList list mirrored on a self-hosted server and marked automatically while watching and reading. A browser extension recognizes the open episode or chapter (Sakura Mangás, MangaDex, Crunchyroll, Netflix and any site registered by URL) and a Rust server keeps everything in sync with AniList, anime and manga.
+- **Key Architectural Highlights**:
+  - *Mirrored List*: Screens read from the server's Postgres, not from AniList. Incremental sync (only what changed, almost always 1 request), full list on a chosen interval, manually or at scheduled times.
+  - *Dual Write*: Each change goes to AniList and to the mirror at the same time. With AniList down, it stays pending and is sent again later.
+  - *Tracking on Sites*: Marks the chapter after a few seconds on the page and the episode when the video passes 85%; custom sites by URL regex, with an advanced mode that reads the chapter number from the page title or a CSS selector.
+  - *New Episode Alerts*: System notification when an episode of an anime being watched comes out, and the number of titles with a new episode on the extension's icon.
+- **Tech Stack**: Rust, axum, sqlx, PostgreSQL, Svelte 5, WXT, Tailwind v4, GSAP, Docker, Ansible
+- **Links**:
+  - [Acerola Sync GitHub](https://github.com/acerola-labs/acerola-sync)
+  - [Preview Banner Image](https://cdn.acerola.app/brand/apps/sync/preview-1920x1080.png)
+  - [Screenshot - Full Page](https://cdn.acerola.app/brand/apps/sync/prints/page-list.png)
+  - [Screenshot - Popup](https://cdn.acerola.app/brand/apps/sync/prints/popup-list.png)
+  - [Screenshot - Title](https://cdn.acerola.app/brand/apps/sync/prints/popup-media.png)
+
+### 4. Brand Maker
 - **Status**: Shipped / Live
 - **Category**: Brand Identity & AI-Agent Design System Tooling
 - **Description**: Static web app that builds a brand's visual identity on screen with a live preview and downloads a design kit that keeps the AI coding agent (Claude Code) on the standard: skills, hooks and dependency-free `.mjs` checkers, plus design tokens in CSS and Tailwind v4.
@@ -158,10 +176,10 @@
   - [Screenshot - Carbon Pattern](https://raw.githubusercontent.com/vinicius-gpl/brand-maker/main/docs/images/padrao-carbon.jpg)
   - [Screenshot - Brand Colors and Tokens](https://raw.githubusercontent.com/vinicius-gpl/brand-maker/main/docs/images/cores-e-padroes.jpg)
 
-### 4. ticket-os
+### 5. Ticket Os
 - **Status**: Shipped / Done
 - **Category**: IT Service Desk & Systems Management Platform
-- **Description**: Comprehensive IT asset management and service desk platform featuring support tickets, hardware inventory, preventive maintenance tracking, and a systems Kanban integrated with GitHub. Includes an automated Go Windows monitoring agent.
+- **Description**: Comprehensive IT asset management and service desk platform featuring support tickets, hardware inventory, preventive maintenance tracking, and a systems Kanban integrated with GitHub. Includes an automated Go Windows monitoring agent. Deployed in production at Azuos Assessoria Contábil.
 - **Key Architectural Highlights**:
   - *Support Ticket System*: Employees submit and track support tickets with attachments and screenshots; ticket access, prioritization, and assignment are governed by granular module permissions.
   - *Hardware Inventory & Maintenance*: Tracks corporate computers, replacement parts, scheduled preventive maintenance cycles, and machine disposal histories with per-device audit trails.
@@ -169,7 +187,7 @@
   - *Go Windows Background Agent*: Standalone Go service installed on workstation machines that captures hardware metrics and automatically updates itself to published LTS versions.
 - **Tech Stack**: TypeScript, SvelteKit, NestJS, PostgreSQL, Drizzle ORM, Go, Docker
 - **Links**:
-  - [ticket-os GitHub](https://github.com/vinicius-gpl/ticket-os)
+  - [Ticket Os GitHub](https://github.com/vinicius-gpl/ticket-os)
   - [Preview Banner Image](https://raw.githubusercontent.com/vinicius-gpl/ticket-os/main/docs/brag/brag.jpg)
   - [Screenshot - Infrastructure Dashboard](https://raw.githubusercontent.com/vinicius-gpl/ticket-os/main/docs/prints/infra-painel.jpg)
   - [Screenshot - Infrastructure Tickets](https://raw.githubusercontent.com/vinicius-gpl/ticket-os/main/docs/prints/infra-chamados.jpg)
@@ -177,22 +195,6 @@
   - [Screenshot - Infrastructure Insights](https://raw.githubusercontent.com/vinicius-gpl/ticket-os/main/docs/prints/infra-inteligencia.jpg)
   - [Screenshot - Maintenance Inventory](https://raw.githubusercontent.com/vinicius-gpl/ticket-os/main/docs/prints/manutencao-inventario.jpg)
 
-### 5. Acerola Sync
-- **Status**: Shipped / Done
-- **Category**: Anime & Manga Tracking Browser Extension with Self-Hosted AniList Sync
-- **Description**: Personal AniList list mirrored on a self-hosted server and marked automatically while watching and reading. A browser extension recognizes the open episode or chapter (Sakura Mangás, MangaDex, Crunchyroll, Netflix and any site registered by URL) and a Rust server keeps everything in sync with AniList, anime and manga.
-- **Key Architectural Highlights**:
-  - *Mirrored List*: Screens read from the server's Postgres, not from AniList. Incremental sync (only what changed, almost always 1 request), full list on a chosen interval, manually or at scheduled times.
-  - *Dual Write*: Each change goes to AniList and to the mirror at the same time. With AniList down, it stays pending and is sent again later.
-  - *Tracking on Sites*: Marks the chapter after a few seconds on the page and the episode when the video passes 85%; custom sites by URL regex, with an advanced mode that reads the chapter number from the page title or a CSS selector.
-  - *New Episode Alerts*: System notification when an episode of an anime being watched comes out, and the number of titles with a new episode on the extension's icon.
-- **Tech Stack**: Rust, axum, sqlx, PostgreSQL, Svelte 5, WXT, Tailwind v4, GSAP, Docker, Ansible
-- **Links**:
-  - [Acerola Sync GitHub](https://github.com/acerola-labs/acerola-sync)
-  - [Preview Banner Image](https://cdn.acerola.app/brand/apps/sync/preview-1920x1080.png)
-  - [Screenshot - Full Page](https://cdn.acerola.app/brand/apps/sync/prints/page-list.png)
-  - [Screenshot - Popup](https://cdn.acerola.app/brand/apps/sync/prints/popup-list.png)
-  - [Screenshot - Title](https://cdn.acerola.app/brand/apps/sync/prints/popup-media.png)
 ### 6. Acerola Translator
 - **Status**: Future Idea / Architecture Defined
 - **Category**: Computer Vision & AI Translation Service
