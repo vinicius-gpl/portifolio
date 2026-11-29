@@ -44,28 +44,20 @@ export const PROJECTS: Project[] = [
 		previewDimensions: { width: 1920, height: 1080 },
 		images: [
 			{
-				title: { en: 'Home', 'pt-br': 'Início' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/home-screen.png'
+				title: { en: 'Library', 'pt-br': 'Biblioteca' },
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/library.png'
 			},
 			{
 				title: { en: 'Reader', 'pt-br': 'Leitor' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/reader-screen.png'
-			},
-			{
-				title: { en: 'Chapters', 'pt-br': 'Capítulos' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/chapters-screen.png'
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/reader.png'
 			},
 			{
 				title: { en: 'History', 'pt-br': 'Histórico' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/history-screen.png'
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/history.png'
 			},
 			{
 				title: { en: 'Settings', 'pt-br': 'Configurações' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/config-screen.png'
-			},
-			{
-				title: { en: 'Network', 'pt-br': 'Rede' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/network-screen.png'
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/settings.png'
 			}
 		],
 		highlights: [
@@ -117,28 +109,24 @@ export const PROJECTS: Project[] = [
 		previewDimensions: { width: 1920, height: 1080 },
 		images: [
 			{
-				title: { en: 'Home', 'pt-br': 'Início' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/home-screen.png'
+				title: { en: 'Library', 'pt-br': 'Biblioteca' },
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/library.png'
+			},
+			{
+				title: { en: 'Comic and chapters', 'pt-br': 'Quadrinho e capítulos' },
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/comic.png'
 			},
 			{
 				title: { en: 'Reader', 'pt-br': 'Leitor' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/reader-screen.png'
-			},
-			{
-				title: { en: 'Chapters', 'pt-br': 'Capítulos' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/chapters-screen.png'
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/reader.png'
 			},
 			{
 				title: { en: 'History', 'pt-br': 'Histórico' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/history-screen.png'
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/history.png'
 			},
 			{
 				title: { en: 'Settings', 'pt-br': 'Configurações' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/config-screen.png'
-			},
-			{
-				title: { en: 'Network', 'pt-br': 'Rede' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/network-screen.png'
+				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/settings.png'
 			}
 		],
 		highlights: [
@@ -211,15 +199,15 @@ export const PROJECTS: Project[] = [
 		images: [
 			{
 				title: { en: 'Full page', 'pt-br': 'Página cheia' },
-				url: 'https://cdn.acerola.app/brand/apps/sync/prints/page-list.png'
+				url: 'https://cdn.acerola.app/brand/apps/sync/prints/extension/page-list.png'
 			},
 			{
 				title: { en: 'Popup', 'pt-br': 'Popup' },
-				url: 'https://cdn.acerola.app/brand/apps/sync/prints/popup-list.png'
+				url: 'https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-list.png'
 			},
 			{
 				title: { en: 'Title', 'pt-br': 'Obra' },
-				url: 'https://cdn.acerola.app/brand/apps/sync/prints/popup-media.png'
+				url: 'https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-media.png'
 			}
 		],
 		highlights: [
