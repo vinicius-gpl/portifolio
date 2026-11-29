@@ -109,7 +109,7 @@
   - [Acerola Android GitHub](https://github.com/acerola-labs/acerola-reader/tree/main/acerola/android)
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
   - [Acerola Reader Documentation](https://docs.acerola.app/)
-  - [Preview Banner Image](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/android/banner/acerola-android-solo.png)
+  - [Preview Banner Image](https://cdn.acerola.app/brand/apps/reader/banners/github-2560x1280.png)
   - [Screenshot - Home Screen](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/android/prints/home-screen.png)
   - [Screenshot - Reader Screen](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/android/prints/reader-screen.png)
   - [Screenshot - Chapters Screen](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/android/prints/chapters-screen.png)

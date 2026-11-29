@@ -16,6 +16,7 @@ export const GET: RequestHandler = async () => {
 		<priority>1.0</priority>
 		<xhtml:link rel="alternate" hreflang="pt-br" href="${siteUrl}/" />
 		<xhtml:link rel="alternate" hreflang="en" href="${siteUrl}/en" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}/" />
 		<image:image>
 			<image:loc>${SOCIAL_IMAGE_URL}</image:loc>
 			<image:title>Vinícius GPL - Portfólio</image:title>
@@ -29,6 +30,7 @@ export const GET: RequestHandler = async () => {
 		<priority>0.8</priority>
 		<xhtml:link rel="alternate" hreflang="pt-br" href="${siteUrl}/" />
 		<xhtml:link rel="alternate" hreflang="en" href="${siteUrl}/en" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}/" />
 		<image:image>
 			<image:loc>${SOCIAL_IMAGE_URL}</image:loc>
 			<image:title>Vinícius GPL - Portfolio</image:title>
@@ -39,7 +41,7 @@ export const GET: RequestHandler = async () => {
 
 	return new Response(sitemap, {
 		headers: {
-			'Content-Type': 'application/xml',
+			'Content-Type': 'application/xml; charset=utf-8',
 			'Cache-Control': 'max-age=0, s-maxage=3600'
 		}
 	});
