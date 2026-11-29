@@ -35,9 +35,9 @@
 	<div class="flex flex-col gap-16">
 		<AcerolaAndroidFeature />
 		<AcerolaDesktopFeature />
+		<AcerolaSyncFeature />
 		<BrandMakerFeature />
 		<TicketOsFeature />
-		<AcerolaSyncFeature />
 	</div>
 
 	{#if rest.length > 0}
