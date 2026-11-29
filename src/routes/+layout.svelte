@@ -14,7 +14,7 @@
 	import MascotSplash from '$lib/components/ui/mascot-splash.svelte';
 	import './layout.css';
 	import * as m from '$lib/paraglide/messages';
-	import { SOCIAL_IMAGE_URL } from '$lib/data/cdn';
+	import { SOCIAL_IMAGE_URL, brandAsset } from '$lib/data/cdn';
 
 	let { children } = $props();
 	const locale = $derived(browser ? (getLocaleForUrl(page.url.href) ?? getLocale()) : getLocale());
@@ -100,9 +100,11 @@
 
 <svelte:head>
 	<title>{m['site.title']()}</title>
+	<!-- favicon.ico stays at the root (browsers ask for /favicon.ico by themselves); the rest from the CDN. -->
 	<link rel="icon" href="/favicon.ico?v=2" sizes="any" />
-	<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2" />
-	<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+	<link rel="icon" type="image/png" sizes="192x192" href={brandAsset('vg/icon-192.png')} />
+	<link rel="icon" type="image/png" sizes="512x512" href={brandAsset('vg/icon-512.png')} />
+	<link rel="apple-touch-icon" href={brandAsset('vg/apple-touch-icon.png')} />
 
 	<!-- Core SEO Meta Tags -->
 	<meta name="description" content={m['site.description']()} />
