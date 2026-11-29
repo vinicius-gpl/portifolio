@@ -27,6 +27,10 @@ export type Project = {
 	highlights?: ProjectHighlight[];
 };
 
+/** Acerola's logo, from its repository on GitHub like every project asset. */
+export const ACEROLA_LOGO_URL =
+	'https://raw.githubusercontent.com/acerola-labs/acerola-brand/main/acerola-brand/static/brand/logo/acerola-logo-foreground.svg';
+
 export const PROJECTS: Project[] = [
 	{
 		id: 'acerola-android',
@@ -40,24 +44,25 @@ export const PROJECTS: Project[] = [
 		tech: ['Kotlin', 'Jetpack Compose', 'Rust', 'Iroh', 'Hilt', 'MangaDex API', 'AniList API'],
 		github: 'https://github.com/acerola-labs/acerola-reader/tree/main/acerola/android',
 		docs: 'https://docs.acerola.app/',
-		preview: 'https://cdn.acerola.app/brand/apps/reader/preview-android-1920x1080.png',
+		preview:
+			'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/android-solo.png',
 		previewDimensions: { width: 1920, height: 1080 },
 		images: [
 			{
 				title: { en: 'Library', 'pt-br': 'Biblioteca' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/library.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/library.png'
 			},
 			{
 				title: { en: 'Reader', 'pt-br': 'Leitor' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/reader.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/reader.png'
 			},
 			{
 				title: { en: 'History', 'pt-br': 'Histórico' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/history.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/history.png'
 			},
 			{
 				title: { en: 'Settings', 'pt-br': 'Configurações' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/android/settings.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/settings.png'
 			}
 		],
 		highlights: [
@@ -105,28 +110,29 @@ export const PROJECTS: Project[] = [
 		tech: ['Rust', 'Tauri v2', 'Svelte 5', 'TypeScript', 'Iroh', 'Tailwind'],
 		github: 'https://github.com/acerola-labs/acerola-reader/tree/main/acerola/desktop',
 		docs: 'https://docs.acerola.app/',
-		preview: 'https://cdn.acerola.app/brand/apps/reader/preview-desktop-1920x1080.png',
+		preview:
+			'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/desktop-solo.png',
 		previewDimensions: { width: 1920, height: 1080 },
 		images: [
 			{
 				title: { en: 'Library', 'pt-br': 'Biblioteca' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/library.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/library.png'
 			},
 			{
 				title: { en: 'Comic and chapters', 'pt-br': 'Quadrinho e capítulos' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/comic.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/comic.png'
 			},
 			{
 				title: { en: 'Reader', 'pt-br': 'Leitor' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/reader.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/reader.png'
 			},
 			{
 				title: { en: 'History', 'pt-br': 'Histórico' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/history.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/history.png'
 			},
 			{
 				title: { en: 'Settings', 'pt-br': 'Configurações' },
-				url: 'https://cdn.acerola.app/brand/apps/reader/prints/desktop/settings.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/settings.png'
 			}
 		],
 		highlights: [
@@ -194,20 +200,21 @@ export const PROJECTS: Project[] = [
 			'Ansible'
 		],
 		github: 'https://github.com/acerola-labs/acerola-sync',
-		preview: 'https://cdn.acerola.app/brand/apps/sync/preview-1920x1080.png',
+		preview:
+			'https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/hero.jpg',
 		previewDimensions: { width: 1920, height: 1080 },
 		images: [
 			{
 				title: { en: 'Full page', 'pt-br': 'Página cheia' },
-				url: 'https://cdn.acerola.app/brand/apps/sync/prints/extension/page-list.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/prints/extension/page-list.png'
 			},
 			{
 				title: { en: 'Popup', 'pt-br': 'Popup' },
-				url: 'https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-list.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/prints/extension/popup-list.png'
 			},
 			{
 				title: { en: 'Title', 'pt-br': 'Obra' },
-				url: 'https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-media.png'
+				url: 'https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/prints/extension/popup-media.png'
 			}
 		],
 		highlights: [
