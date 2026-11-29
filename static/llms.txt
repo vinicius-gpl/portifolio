@@ -111,12 +111,10 @@
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
   - [Acerola Reader Documentation](https://docs.acerola.app/)
   - [Preview Banner Image](https://cdn.acerola.app/brand/apps/reader/preview-android-1920x1080.png)
-  - [Screenshot - Home Screen](https://cdn.acerola.app/brand/apps/reader/prints/android/home-screen.png)
-  - [Screenshot - Reader Screen](https://cdn.acerola.app/brand/apps/reader/prints/android/reader-screen.png)
-  - [Screenshot - Chapters Screen](https://cdn.acerola.app/brand/apps/reader/prints/android/chapters-screen.png)
-  - [Screenshot - History Screen](https://cdn.acerola.app/brand/apps/reader/prints/android/history-screen.png)
-  - [Screenshot - Settings Screen](https://cdn.acerola.app/brand/apps/reader/prints/android/config-screen.png)
-  - [Screenshot - Network Screen](https://cdn.acerola.app/brand/apps/reader/prints/android/network-screen.png)
+  - [Screenshot - Library](https://cdn.acerola.app/brand/apps/reader/prints/android/library.png)
+  - [Screenshot - Reader](https://cdn.acerola.app/brand/apps/reader/prints/android/reader.png)
+  - [Screenshot - History](https://cdn.acerola.app/brand/apps/reader/prints/android/history.png)
+  - [Screenshot - Settings](https://cdn.acerola.app/brand/apps/reader/prints/android/settings.png)
 
 ### 2. Acerola Desktop
 - **Status**: In Development / Officially Published on Microsoft Store
@@ -134,12 +132,11 @@
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
   - [Acerola Reader Documentation](https://docs.acerola.app/)
   - [Preview Banner Image](https://cdn.acerola.app/brand/apps/reader/preview-desktop-1920x1080.png)
-  - [Screenshot - Home Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/home-screen.png)
-  - [Screenshot - Reader Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/reader-screen.png)
-  - [Screenshot - Chapters Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/chapters-screen.png)
-  - [Screenshot - History Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/history-screen.png)
-  - [Screenshot - Settings Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/config-screen.png)
-  - [Screenshot - Network Screen](https://cdn.acerola.app/brand/apps/reader/prints/desktop/network-screen.png)
+  - [Screenshot - Library](https://cdn.acerola.app/brand/apps/reader/prints/desktop/library.png)
+  - [Screenshot - Comic and Chapters](https://cdn.acerola.app/brand/apps/reader/prints/desktop/comic.png)
+  - [Screenshot - Reader](https://cdn.acerola.app/brand/apps/reader/prints/desktop/reader.png)
+  - [Screenshot - History](https://cdn.acerola.app/brand/apps/reader/prints/desktop/history.png)
+  - [Screenshot - Settings](https://cdn.acerola.app/brand/apps/reader/prints/desktop/settings.png)
 
 ### 3. Acerola Sync
 - **Status**: Shipped / Done
@@ -154,9 +151,9 @@
 - **Links**:
   - [Acerola Sync GitHub](https://github.com/acerola-labs/acerola-sync)
   - [Preview Banner Image](https://cdn.acerola.app/brand/apps/sync/preview-1920x1080.png)
-  - [Screenshot - Full Page](https://cdn.acerola.app/brand/apps/sync/prints/page-list.png)
-  - [Screenshot - Popup](https://cdn.acerola.app/brand/apps/sync/prints/popup-list.png)
-  - [Screenshot - Title](https://cdn.acerola.app/brand/apps/sync/prints/popup-media.png)
+  - [Screenshot - Full Page](https://cdn.acerola.app/brand/apps/sync/prints/extension/page-list.png)
+  - [Screenshot - Popup](https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-list.png)
+  - [Screenshot - Title](https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-media.png)
 
 ### 4. Brand Maker
 - **Status**: Shipped / Live
