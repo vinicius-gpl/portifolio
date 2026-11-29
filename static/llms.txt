@@ -110,11 +110,11 @@
   - [Acerola Android GitHub](https://github.com/acerola-labs/acerola-reader/tree/main/acerola/android)
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
   - [Acerola Reader Documentation](https://docs.acerola.app/)
-  - [Preview Banner Image](https://cdn.acerola.app/brand/apps/reader/preview-android-1920x1080.png)
-  - [Screenshot - Library](https://cdn.acerola.app/brand/apps/reader/prints/android/library.png)
-  - [Screenshot - Reader](https://cdn.acerola.app/brand/apps/reader/prints/android/reader.png)
-  - [Screenshot - History](https://cdn.acerola.app/brand/apps/reader/prints/android/history.png)
-  - [Screenshot - Settings](https://cdn.acerola.app/brand/apps/reader/prints/android/settings.png)
+  - [Preview Banner Image](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/android-solo.png)
+  - [Screenshot - Library](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/library.png)
+  - [Screenshot - Reader](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/reader.png)
+  - [Screenshot - History](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/history.png)
+  - [Screenshot - Settings](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/settings.png)
 
 ### 2. Acerola Desktop
 - **Status**: In Development / Officially Published on Microsoft Store
@@ -131,12 +131,12 @@
   - [Acerola Desktop GitHub](https://github.com/acerola-labs/acerola-reader/tree/main/acerola/desktop)
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
   - [Acerola Reader Documentation](https://docs.acerola.app/)
-  - [Preview Banner Image](https://cdn.acerola.app/brand/apps/reader/preview-desktop-1920x1080.png)
-  - [Screenshot - Library](https://cdn.acerola.app/brand/apps/reader/prints/desktop/library.png)
-  - [Screenshot - Comic and Chapters](https://cdn.acerola.app/brand/apps/reader/prints/desktop/comic.png)
-  - [Screenshot - Reader](https://cdn.acerola.app/brand/apps/reader/prints/desktop/reader.png)
-  - [Screenshot - History](https://cdn.acerola.app/brand/apps/reader/prints/desktop/history.png)
-  - [Screenshot - Settings](https://cdn.acerola.app/brand/apps/reader/prints/desktop/settings.png)
+  - [Preview Banner Image](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/desktop-solo.png)
+  - [Screenshot - Library](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/library.png)
+  - [Screenshot - Comic and Chapters](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/comic.png)
+  - [Screenshot - Reader](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/reader.png)
+  - [Screenshot - History](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/history.png)
+  - [Screenshot - Settings](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/settings.png)
 
 ### 3. Acerola Sync
 - **Status**: Shipped / Done
@@ -150,10 +150,10 @@
 - **Tech Stack**: Rust, axum, sqlx, PostgreSQL, Svelte 5, WXT, Tailwind v4, GSAP, Docker, Ansible
 - **Links**:
   - [Acerola Sync GitHub](https://github.com/acerola-labs/acerola-sync)
-  - [Preview Banner Image](https://cdn.acerola.app/brand/apps/sync/preview-1920x1080.png)
-  - [Screenshot - Full Page](https://cdn.acerola.app/brand/apps/sync/prints/extension/page-list.png)
-  - [Screenshot - Popup](https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-list.png)
-  - [Screenshot - Title](https://cdn.acerola.app/brand/apps/sync/prints/extension/popup-media.png)
+  - [Preview Banner Image](https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/hero.jpg)
+  - [Screenshot - Full Page](https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/prints/extension/page-list.png)
+  - [Screenshot - Popup](https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/prints/extension/popup-list.png)
+  - [Screenshot - Title](https://raw.githubusercontent.com/acerola-labs/acerola-sync/main/docs/github/ptbr/prints/extension/popup-media.png)
 
 ### 4. Brand Maker
 - **Status**: Shipped / Live
