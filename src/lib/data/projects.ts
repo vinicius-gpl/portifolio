@@ -43,7 +43,7 @@ export const PROJECTS: Project[] = [
 		},
 		tech: ['Kotlin', 'Jetpack Compose', 'Rust', 'Iroh', 'Hilt', 'MangaDex API', 'AniList API'],
 		github: 'https://github.com/acerola-labs/acerola-reader/tree/main/acerola/android',
-		docs: 'https://docs.acerola.app/',
+		docs: 'https://docs.reader.acerola.app/',
 		preview:
 			'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/android-solo.png',
 		previewDimensions: { width: 1920, height: 1080 },
@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
 		},
 		tech: ['Rust', 'Tauri v2', 'Svelte 5', 'TypeScript', 'Iroh', 'Tailwind'],
 		github: 'https://github.com/acerola-labs/acerola-reader/tree/main/acerola/desktop',
-		docs: 'https://docs.acerola.app/',
+		docs: 'https://docs.reader.acerola.app/',
 		preview:
 			'https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/desktop-solo.png',
 		previewDimensions: { width: 1920, height: 1080 },
@@ -271,7 +271,6 @@ export const PROJECTS: Project[] = [
 			'GitHub Pages'
 		],
 		github: 'https://github.com/vinicius-gpl/brand-maker',
-		demo: 'https://brand-maker.vinicius-gpl.com',
 		preview:
 			'https://raw.githubusercontent.com/vinicius-gpl/brand-maker/main/docs/banner/banner.jpg',
 		previewDimensions: { width: 1920, height: 1080 },
