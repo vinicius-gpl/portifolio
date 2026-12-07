@@ -109,7 +109,7 @@
 - **Links**:
   - [Acerola Android GitHub](https://github.com/acerola-labs/acerola-reader/tree/main/acerola/android)
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
-  - [Acerola Reader Documentation](https://docs.acerola.app/)
+  - [Acerola Reader Documentation](https://docs.reader.acerola.app/)
   - [Preview Banner Image](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/android-solo.png)
   - [Screenshot - Library](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/library.png)
   - [Screenshot - Reader](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/android/reader.png)
@@ -130,7 +130,7 @@
 - **Links**:
   - [Acerola Desktop GitHub](https://github.com/acerola-labs/acerola-reader/tree/main/acerola/desktop)
   - [Acerola Monorepo GitHub](https://github.com/acerola-labs/acerola-reader)
-  - [Acerola Reader Documentation](https://docs.acerola.app/)
+  - [Acerola Reader Documentation](https://docs.reader.acerola.app/)
   - [Preview Banner Image](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/showcase/desktop-solo.png)
   - [Screenshot - Library](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/library.png)
   - [Screenshot - Comic and Chapters](https://raw.githubusercontent.com/acerola-labs/acerola-reader/main/docs/github/ptbr/prints/desktop/comic.png)
@@ -166,7 +166,6 @@
   - *100% Static*: The kit is generated in the browser — nothing leaves the user's machine. Deployed to GitHub Pages on a custom domain, with a Caddy Docker image as an alternative.
 - **Tech Stack**: SvelteKit, Svelte 5, TypeScript, Tailwind v4, Vitest, Docker, GitHub Pages
 - **Links**:
-  - [Brand Maker (live)](https://brand-maker.vinicius-gpl.com)
   - [Brand Maker GitHub](https://github.com/vinicius-gpl/brand-maker)
   - [Preview Banner Image](https://raw.githubusercontent.com/vinicius-gpl/brand-maker/main/docs/banner/banner.jpg)
   - [Screenshot - Editor and Preview](https://raw.githubusercontent.com/vinicius-gpl/brand-maker/main/docs/images/editor.jpg)

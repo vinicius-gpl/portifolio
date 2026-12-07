@@ -20,11 +20,11 @@ describe('BrandMakerFeature', () => {
 		expect(container.querySelector(`a[href="${project.github}"]`)).not.toBeNull();
 	});
 
-	test('renders its live demo link', async () => {
-		const { container } = render(BrandMakerFeature);
+	test('has no demo link', async () => {
+		const { getByText } = render(BrandMakerFeature);
 
-		expect(project.demo).toBe('https://brand-maker.vinicius-gpl.com');
-		expect(container.querySelector(`a[href="${project.demo}"]`)).not.toBeNull();
+		expect(project.demo).toBeUndefined();
+		await expect.element(getByText('Demo', { exact: true })).not.toBeInTheDocument();
 	});
 
 	test('renders its tech stack', async () => {
